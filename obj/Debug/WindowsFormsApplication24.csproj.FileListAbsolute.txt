@@ -35,7 +35,6 @@ C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\obj\Debug\WindowsF
 C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\obj\Debug\WindowsFormsApplication24.pdb
 C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\bin\Debug\WindowsFormsApplication24.exe
 C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\bin\Debug\WindowsFormsApplication24.pdb
-C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\obj\Debug\WindowsFormsApplication24.csprojResolveAssemblyReference.cache
 C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\obj\Debug\WindowsFormsApplication24.Form1.resources
 C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\obj\Debug\WindowsFormsApplication24.Properties.Resources.resources
 C:\Users\ATC\Documents\ABCD\clcclcl\WindowsFormsApplication24\obj\Debug\WindowsFormsApplication24.csproj.GenerateResource.Cache

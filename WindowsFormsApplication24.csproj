@@ -32,7 +32,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <ApplicationIcon>2222ico.ico</ApplicationIcon>
+    <ApplicationIcon>1111.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Bunifu_UI_v1.52">
@@ -108,7 +108,9 @@
     <None Include="Resources\20250120_205147.jpg" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="1111.ico" />
     <Content Include="2222ico.ico" />
+    <Content Include="icons8_math.ico" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

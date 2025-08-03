@@ -56,7 +56,6 @@
             this.label2 = new System.Windows.Forms.Label();
             this.guna2CircleButton1 = new Guna.UI2.WinForms.Guna2CircleButton();
             this.txtresult = new Guna.UI2.WinForms.Guna2TextBox();
-            this.guna2CircleButton4 = new Guna.UI2.WinForms.Guna2CircleButton();
             this.SuspendLayout();
             // 
             // butmulti
@@ -636,28 +635,6 @@
             this.txtresult.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             this.txtresult.TextChanged += new System.EventHandler(this.txtresult_TextChanged);
             // 
-            // guna2CircleButton4
-            // 
-            this.guna2CircleButton4.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.guna2CircleButton4.BackColor = System.Drawing.Color.White;
-            this.guna2CircleButton4.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.guna2CircleButton4.BorderRadius = 10;
-            this.guna2CircleButton4.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
-            this.guna2CircleButton4.CheckedState.Parent = this.guna2CircleButton4;
-            this.guna2CircleButton4.CustomImages.Parent = this.guna2CircleButton4;
-            this.guna2CircleButton4.FillColor = System.Drawing.Color.LimeGreen;
-            this.guna2CircleButton4.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2CircleButton4.ForeColor = System.Drawing.Color.White;
-            this.guna2CircleButton4.HoverState.Parent = this.guna2CircleButton4;
-            this.guna2CircleButton4.Location = new System.Drawing.Point(248, 3);
-            this.guna2CircleButton4.Name = "guna2CircleButton4";
-            this.guna2CircleButton4.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
-            this.guna2CircleButton4.ShadowDecoration.Parent = this.guna2CircleButton4;
-            this.guna2CircleButton4.Size = new System.Drawing.Size(35, 25);
-            this.guna2CircleButton4.TabIndex = 33;
-            this.guna2CircleButton4.Text = "=";
-            this.guna2CircleButton4.Click += new System.EventHandler(this.guna2CircleButton4_Click);
-            // 
             // Form1
             // 
             this.AllowDrop = true;
@@ -665,7 +642,6 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(323, 630);
-            this.Controls.Add(this.guna2CircleButton4);
             this.Controls.Add(this.guna2CircleButton1);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.guna2CircleButton2);
@@ -735,7 +711,6 @@
         private System.Windows.Forms.Button button1;
         private Guna.UI2.WinForms.Guna2CircleButton guna2CircleButton1;
         private Guna.UI2.WinForms.Guna2TextBox txtresult;
-        private Guna.UI2.WinForms.Guna2CircleButton guna2CircleButton4;
 
     }
 }
